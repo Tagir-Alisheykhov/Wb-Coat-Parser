@@ -1,0 +1,109 @@
+# Файлы окружения (env)
+.env.prod
+.env.local
+.env
+hlam/.env.prod
+.env.development
+hlam/.env.prod
+.env.prod
+.env.production
+.env
+.env.docker
+*.env
+
+# Логи и системные файлы
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Директории зависимостей
+node_modules/
+bower_components/
+.pnp
+.pnp.js
+
+# Кэш и временные файлы
+.cache/
+.temp/
+.tmp/
+.DS_Store
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+**/__pycache__/
+**/*.pyc
+
+integrated_gov_data/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Директории сборки / артефактов
+dist/
+build/
+out/
+.next/
+.nuxt/
+.serverless/
+.turbo/
+.output/
+
+# Тестовые покрытия и отчеты
+coverage/
+.nyc_output/
+*.lcov
+
+# Пакетные менеджеры
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+shrinkwrap.json
+
+# Документация и настройки
+.editorconfig
+.eslintcache
+.prettierignore
+
+# Бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.jar
+*.class
+
+# Docker
+#docker-compose.override.yml
+#.dockerignore
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Redis
+*.rdb
+
+# Celery beat
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat-schedule.bak
+celerybeat-schedule.dat
+celerybeat-schedule.dir

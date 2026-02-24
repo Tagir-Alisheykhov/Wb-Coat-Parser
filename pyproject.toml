@@ -1,0 +1,20 @@
+[project]
+name = "wb-coat-parser"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "alisheykhov99@gmail.com"}
+]
+license = {text = "Without a license"}
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pandas (>=3.0.1,<4.0.0)",
+    "aiohttp (>=3.13.3,<4.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
