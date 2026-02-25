@@ -107,3 +107,12 @@ celerybeat-schedule.*
 celerybeat-schedule.bak
 celerybeat-schedule.dat
 celerybeat-schedule.dir
+
+# Project specific
+data/
+logs/*.log
+*.xlsx
+*.json
+
+# Poetry
+poetry.lock
